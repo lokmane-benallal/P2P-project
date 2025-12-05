@@ -1,0 +1,40 @@
+# Compiled class files
+bin/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+
+# Package files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Build directories
+target/
+build/
+out/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
